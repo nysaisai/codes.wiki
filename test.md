@@ -1,9 +1,9 @@
-`public function index(){
+`
+public function index(){
         // 登录检测
         session('urlReferer',__SELF__);
         $this->isLogin();
         $mid = session('mid') ;
-
         $M_d = M('discount') ;
         $date_tmp = date('Y-m-d').' 12:00:00' ;
         $res_d_count = $M_d->where("getdate='".$date_tmp."'")->count();
@@ -18,4 +18,6 @@
         $this->assign('res_d_decrease',$res_d_decrease);
         $this->assign('res_d_decrease_begin',$res_d_decrease_begin);
         $this->display();
-    }`大丰收的
+}
+`
+大丰收的
